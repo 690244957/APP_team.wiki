@@ -37,6 +37,8 @@
 
 1.[产品架构图](https://www.processon.com/view/link/5c14f07ce4b00a4d6238a924)
 
+1.[全流程图](https://www.processon.com/view/link/5c175d84e4b00c79bf000f28?from=singlemessage)
+
 3.[语音分离流程图](https://www.processon.com/view/link/5c189661e4b095ccfee48560)
 
 4.[用户体系架构图](https://www.processon.com/view/link/5c18a010e4b095ccfee4a762)
@@ -54,6 +56,7 @@
 交互功能逻辑见：
 
 前端PRD [公告](http://epcobserver.gitee.io/app_team/#g=1&p=公告)
+
 前端PRD [意见反馈](http://epcobserver.gitee.io/app_team/#g=1&p=意见反馈)
 
 **PRD5： 前端产品逻辑性**
