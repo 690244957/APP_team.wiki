@@ -47,9 +47,9 @@
 
 **PRD3：CMS产品信息设计**
 
-1.[产品架构图](https://www.processon.com/view/link/5c15ff26e4b0e651c726d0cd)
+1.[产品架构图](https://690244957.github.io/APP_CMS/index.html#g=1&p=cms框架图)
 
-2.[角色权限图](https://www.processon.com/view/link/5c15ff26e4b0e651c726d0cd)
+2.[角色权限图](https://690244957.github.io/APP_CMS/index.html#g=1&p=cms权限图)
 
 **PRD4： 前端产品与CMS产品交互性**
 
