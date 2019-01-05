@@ -8,7 +8,7 @@
 
 用户无需登录就可以体验产品的功能，而且不会一再提醒用户登录，除非某些功能需要登录才会提醒用户，这样的话用户即便在设备网络异常的状态下也可以使用产品
 
-* 支持实时保存体验功能在前端产品文档[个人编辑](http://epcobserver.gitee.io/app_team/#g=1&p=个人编辑)页面
+* 支持实时保存体验功能在前端产品文档[个人文档编辑](http://epcobserver.gitee.io/app_team/#g=1&p=个人文档编辑)页面
 
 该功能的平静技术设计原则体现在：
 
@@ -20,7 +20,7 @@
 
 小红点提醒新公告的功能可以减少用户使用产品接触的讯息量，以平静的方式提醒用户。
 
-* 等待页功能在前端产品文档[知识图谱](http://epcobserver.gitee.io/app_team/#g=1&p=知识图谱)页面
+* 等待页功能在前端产品文档[图像合成](http://epcobserver.gitee.io/app_team/#g=1&p=图像合成)页面
 
 该功能的平静技术设计原则体现在：
 
@@ -35,13 +35,15 @@
 
 **PRD2：前端产品信息设计**
 
-1.[产品架构图](https://www.processon.com/view/link/5c14f07ce4b00a4d6238a924)
+1.[产品架构图](http://epcobserver.gitee.io/app_team/#g=1&p=产品架构图)
 
-1.[全流程图](https://www.processon.com/view/link/5c175d84e4b00c79bf000f28?from=singlemessage)
+1.[全流程图](http://epcobserver.gitee.io/app_team/#g=1&p=全流程图)
 
-3.[语音分离流程图](https://www.processon.com/view/link/5c189661e4b095ccfee48560)
+3.[语音分离流程图](http://epcobserver.gitee.io/app_team/#g=1&p=语音分离流程图)
 
-4.[用户体系架构图](https://www.processon.com/view/link/5c18a010e4b095ccfee4a762)
+4.[图像合成流程图](http://epcobserver.gitee.io/app_team/#g=1&p=图像合成流程图)
+
+5.[用户体系架构图](http://epcobserver.gitee.io/app_team/#g=1&p=用户体系架构图)
 
 **PRD3：CMS产品信息设计**
 
@@ -55,12 +57,12 @@
 
 交互功能逻辑见：
 
-前端PRD [公告](http://epcobserver.gitee.io/app_team/#g=1&p=公告)
+前端PRD [个人中心](http://epcobserver.gitee.io/app_team/#g=1&p=个人中心)
 
 前端PRD [意见反馈](http://epcobserver.gitee.io/app_team/#g=1&p=意见反馈)
 
 **PRD5： 前端产品逻辑性**
 
-见[前端产品PRD](http://epcobserver.gitee.io/app_team/#g=1&p=%E9%A6%96%E9%A1%B5)
+见[前端产品PRD](http://epcobserver.gitee.io/app_team/#g=1&p=产品架构图)
 
 
